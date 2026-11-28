@@ -25,7 +25,7 @@ jobs:
       # and red on the PR, which is exactly when you want to hear about it.
       - uses: actions/checkout@v7
         with:
-          repository: BaoTNguyen/heart
+          repository: BaoTNguyen/heart-python
           ref: ${{ github.base_ref == 'main' && 'main' || 'dev' }}
           path: heart
 
