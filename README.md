@@ -1,6 +1,6 @@
 # About
 
-plexus is part of [vascular](https://github.com/BaoTNguyen/vascular), the software factory
+plexus is part of [vascular](https://github.com/BaoTNguyen/vascular-v1), the software factory
 monorepo. This repo acts as the platform to plan features and break them down into agent runs.
 
 Give plexus a goal and the test suite that defines "done". It plans the goal
@@ -41,7 +41,7 @@ plexus installs from vascular. It is not on PyPI, and a package named `plexus`
 there belongs to someone else.
 
 ```bash
-git clone --recursive https://github.com/BaoTNguyen/vascular
+git clone --recursive https://github.com/BaoTNguyen/vascular-v1 vascular
 cd vascular/plexus
 uv sync && uv run pytest -q
 uv run plexus doctor   # what this machine still needs; --fix provisions it
